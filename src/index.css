@@ -1,0 +1,26 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  color: #202923;
+  background: #f7f7f4;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; }
+button, input, select { font: inherit; }
+.book-art-green {
+  background: linear-gradient(145deg, #254d3b 0%, #173629 100%);
+  border: 1px solid rgba(255,255,255,.16);
+}
+.book-art-gold {
+  background: linear-gradient(145deg, #e9c98f 0%, #d9ad68 100%);
+  border: 1px solid rgba(90,65,30,.12);
+}
